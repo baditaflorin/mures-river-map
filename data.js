@@ -2,9 +2,11 @@ window.MuresData = {
   metadata: {
     muresOsmRelation: 89325,
     muresWikidata: "Q207493",
-    muresLengthKm: 789,
-    tiszaSegmentKm: 164,
-    totalToDanubeKm: 953,
+    // Measured along the OpenStreetMap river lines, 24 December 2026.
+    muresLengthKm: 780,
+    tiszaSegmentKm: 174,
+    totalToDanubeKm: 954,
+    officialMuresLengthKm: 789,
     sourceName: "Izvoru Mureșului / Hășmaș Mountains",
     mouthName: "Mureș-Tisza confluence near Szeged"
   },
@@ -48,7 +50,8 @@ window.MuresData = {
         [45.802, 20.126],
         [45.617, 20.047],
         [45.370, 20.160],
-        [45.209, 20.276]
+        [45.209, 20.276],
+        [45.133, 20.276]
       ]
     },
     danube: {
@@ -57,7 +60,7 @@ window.MuresData = {
       points: [
         [45.338, 19.822],
         [45.255, 19.846],
-        [45.209, 20.276],
+        [45.133, 20.276],
         [44.999, 20.352],
         [44.821, 20.450]
       ]
@@ -75,65 +78,65 @@ window.MuresData = {
     {
       name: "Upper gorge",
       detail: "Toplița",
-      km: 96,
+      km: 80,
       elevationM: 660,
       coords: [46.925, 25.353]
     },
     {
       name: "Gurghiu reach",
       detail: "Reghin",
-      km: 205,
+      km: 155,
       elevationM: 368,
       coords: [46.776, 24.705]
     },
     {
       name: "Central basin",
       detail: "Târgu Mureș",
-      km: 260,
+      km: 190,
       elevationM: 320,
       coords: [46.546, 24.562]
     },
     {
       name: "Apuseni tributaries",
       detail: "Luduș / Arieș",
-      km: 345,
+      km: 264,
       elevationM: 275,
       coords: [46.492, 24.096]
     },
     {
       name: "Alba corridor",
       detail: "Alba Iulia",
-      km: 482,
+      km: 370,
       elevationM: 249,
       coords: [46.066, 23.570]
     },
     {
       name: "Hunedoara reach",
       detail: "Deva / Strei",
-      km: 590,
+      km: 456,
       elevationM: 192,
       coords: [45.870, 22.910]
     },
     {
       name: "Lower Mureș",
       detail: "Arad",
-      km: 724,
+      km: 654,
       elevationM: 118,
       coords: [46.176, 21.318]
     },
     {
       name: "Tisza confluence",
       detail: "near Szeged",
-      km: 789,
+      km: 780,
       elevationM: 73,
       coords: [46.252, 20.194]
     },
     {
       name: "Danube confluence",
-      detail: "Tisza at Titel",
-      km: 953,
-      elevationM: 75,
-      coords: [45.209, 20.276]
+      detail: "Tisza mouth, below Titel",
+      km: 954,
+      elevationM: 70,
+      coords: [45.133, 20.276]
     }
   ],
 
@@ -246,7 +249,7 @@ window.MuresData = {
     },
     {
       name: "Ampoi",
-      lengthKm: 60,
+      lengthKm: 49,
       side: "right bank",
       mouth: "Alba Iulia",
       qid: "Q477286",
@@ -285,13 +288,15 @@ window.MuresData = {
     {
       name: "Geoagiu",
       lengthKm: 48,
-      side: "left bank",
-      mouth: "near Geoagiu",
+      side: "right bank",
+      mouth: "near Teiuș",
       qid: "Q3297006",
       points: [
-        [45.835, 23.225],
-        [45.915, 23.175],
-        [45.940, 23.150]
+        [46.317, 23.284],
+        [46.256, 23.309],
+        [46.302, 23.415],
+        [46.300, 23.532],
+        [46.187, 23.705]
       ]
     }
   ]

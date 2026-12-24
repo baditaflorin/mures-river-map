@@ -384,9 +384,9 @@
 
     els.muresLength.textContent = km(DATA.metadata.muresLengthKm);
     els.totalLength.textContent = km(DATA.metadata.totalToDanubeKm);
-    els.lengthStatus.textContent = `Catalog: ${km(DATA.metadata.muresLengthKm)} Mureș + ${km(
+    els.lengthStatus.textContent = `Measured on OpenStreetMap: ${km(DATA.metadata.muresLengthKm)} Mureș + ${km(
       DATA.metadata.tiszaSegmentKm
-    )} Tisza reach`;
+    )} Tisza. Official Mureș length: ${km(DATA.metadata.officialMuresLengthKm)}`;
 
     return {
       simplifiedMainKm,
@@ -1077,7 +1077,7 @@
         .addTo(groups.osm);
     });
 
-    els.osmStatus.textContent = `OSM Mureș geometry: ${ways.length} segments, ${km(osmKm)}`;
+    els.osmStatus.textContent = `OSM Mureș geometry: ${ways.length} segments, ${km(osmKm)} with side branches`;
   }
 
   async function loadOsmMajorTributaryGeometry() {

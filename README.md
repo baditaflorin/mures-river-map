@@ -35,6 +35,7 @@ http://localhost:4173
 - Wikidata direct tributary catalog for entities with `mouth of the watercourse = Mureș`.
 - Wikidata complete-basin catalog using recursive `mouth of the watercourse` links back to the Mureș.
 - Curated route and major tributary coordinates in `data.js` for a reliable offline fallback.
+- Distances in `data.js`: measured along the OpenStreetMap lines of the Mureș and the Tisza on 24 December 2026, without side branches. A stop is the point of the river nearest to the town. The Mureș comes out at 780 km; its official length is 789 km.
 - Elevation samples in `data.js`, based on point samples from the Open-Meteo Elevation API and rounded to whole meters.
 
 OpenStreetMap data is available under the ODbL. Wikidata content is available under CC0.
